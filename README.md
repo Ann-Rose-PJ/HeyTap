@@ -2,6 +2,7 @@
 
 # HeyTap
 
+
 ### Book. Manage. Experience.
 
 HeyTap is a unified booking and management platform designed to bring travel, transportation, entertainment, and accommodation services together in one convenient digital experience.
